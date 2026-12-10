@@ -1,0 +1,11 @@
+{
+  "schema": "synth.project/v2",
+  "name": "pandion-cristatus",
+  "domain": "biosphere",
+  "work_packet": "TW-21",
+  "entity_iri": "https://ecopunk.org/entity/taxa/pandion-cristatus",
+  "entry_source": "source/pandion-cristatus.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}

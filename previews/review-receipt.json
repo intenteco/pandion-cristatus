@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      0.7649700045585632,
+      0.3746599853038788,
+      0.31240999698638916
+    ],
+    "bounds_min": [
+      -0.7649700045585632,
+      0.0,
+      -0.2887499928474426
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 2.3790457248687744,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      0.0,
+      0.1873299926519394,
+      0.011830002069473267
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 32,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 2.3790457248687744,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 15900,
+    "vertex_count": 8078,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 257792,
+    "path": "\\\\?\\C:\\github\\eco-intent\\pandion-cristatus\\dist\\pandion-cristatus.10d",
+    "sha256": "3adcaeb96136aa7f9a57181045fc9e4fc2a894e354a4f5fbbafcf2b01138f2d4"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 132374,
+      "camera_distance_applied": 2.3790457248687744,
+      "camera_distance_requested": 2.3790457248687744,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        0.0,
+        0.1873299926519394,
+        0.011830002069473267
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "d9a00775050261cdfa980f49c78a0921ad5e612ab47b533cc9e97661fdda2bfb",
+      "width": 2048
+    },
+    {
+      "bytes": 113913,
+      "camera_distance_applied": 2.3790457248687744,
+      "camera_distance_requested": 2.3790457248687744,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.1873299926519394,
+        0.011830002069473267
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "901c2025b925f412c8d4c4948ab8d297f5baeba8f627fef7530af3c15a29ecc1",
+      "width": 2048
+    },
+    {
+      "bytes": 130579,
+      "camera_distance_applied": 2.3790457248687744,
+      "camera_distance_requested": 2.3790457248687744,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.1873299926519394,
+        0.011830002069473267
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "f7d8927c8f1da01dceccd731a5f58497f8189f6c0a830f567f9dc8f6b0181e2d",
+      "width": 2048
+    }
+  ],
+  "work_packet": "TW-21",
+  "slug": "pandion-cristatus",
+  "inspected_by_generator": false
+}
