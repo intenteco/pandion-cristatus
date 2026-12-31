@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 257792,
-    "path": "\\\\?\\C:\\github\\eco-intent\\pandion-cristatus\\dist\\pandion-cristatus.10d",
+    "path": "\\/?/<workspace>/eco-intent/pandion-cristatus/dist/pandion-cristatus.10d",
     "sha256": "3adcaeb96136aa7f9a57181045fc9e4fc2a894e354a4f5fbbafcf2b01138f2d4"
   },
   "textures": {
