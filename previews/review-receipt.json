@@ -19,7 +19,7 @@
       0.1873299926519394,
       0.011830002069473267
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 32,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 15900,
     "vertex_count": 8078,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 257792,
-    "path": "\\/?/<workspace>/eco-intent/pandion-cristatus/dist/pandion-cristatus.10d",
-    "sha256": "3adcaeb96136aa7f9a57181045fc9e4fc2a894e354a4f5fbbafcf2b01138f2d4"
+    "bytes": 2304000,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\pandion-cristatus\\subd\\export\\pandion-cristatus-pbr.10d",
+    "sha256": "34718194404f401bb58e91c29df49c746eb0d8f7384510491b416afd762a0e18"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 132374,
+      "bytes": 4742588,
       "camera_distance_applied": 2.3790457248687744,
       "camera_distance_requested": 2.3790457248687744,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "d9a00775050261cdfa980f49c78a0921ad5e612ab47b533cc9e97661fdda2bfb",
+      "sha256": "1b3fe2a53d7e27fc9f2a5741e888b1e4c92c6facd3fe97d3678cb6367a75c0d7",
       "width": 2048
     },
     {
-      "bytes": 113913,
+      "bytes": 4717157,
       "camera_distance_applied": 2.3790457248687744,
       "camera_distance_requested": 2.3790457248687744,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "901c2025b925f412c8d4c4948ab8d297f5baeba8f627fef7530af3c15a29ecc1",
+      "sha256": "6d3d48b028a7e99879a6396fbc2ea7622328c0f19c8a65b98a5b592cd1fc55be",
       "width": 2048
     },
     {
-      "bytes": 130579,
+      "bytes": 4718889,
       "camera_distance_applied": 2.3790457248687744,
       "camera_distance_requested": 2.3790457248687744,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "f7d8927c8f1da01dceccd731a5f58497f8189f6c0a830f567f9dc8f6b0181e2d",
+      "sha256": "ae23b4fe2e313e5f90ef42b025feed15f8807dfe576c0820088a91c108896503",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-21",
-  "slug": "pandion-cristatus",
-  "inspected_by_generator": false
+  ]
 }
